@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.65](https://github.com/icoretech/codex-action/compare/v0.9.64...v0.9.65) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update codex-docker image to v0.173.0 ([#139](https://github.com/icoretech/codex-action/issues/139)) ([54b013e](https://github.com/icoretech/codex-action/commit/54b013e17929f157861bde3b7bc1fafdeae3151d))
+
 ## [0.9.64](https://github.com/icoretech/codex-action/compare/v0.9.63...v0.9.64) (2026-11-24)
 
 
