@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.66](https://github.com/icoretech/codex-action/compare/v0.9.65...v0.9.66) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update the default Codex container to 0.174.0 ([f4704a3](https://github.com/icoretech/codex-action/commit/f4704a3c3afbf8c2837826a46645b60e84a340a9))
+
 ## [0.9.65](https://github.com/icoretech/codex-action/compare/v0.9.64...v0.9.65) (2026-12-02)
 
 
