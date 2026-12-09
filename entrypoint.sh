@@ -65,9 +65,9 @@ remove_execution_container() {
   container_id=""
 }
 
-# Cross-platform base64 decode (GNU uses -d, macOS uses -D)
+# Probe the supported decode flag without consuming the caller's input.
 b64decode() {
-  if base64 --help 2>&1 | grep -q '\-d'; then
+  if base64 -d </dev/null >/dev/null 2>&1; then
     base64 -d
   else
     base64 -D
@@ -142,9 +142,9 @@ fi
 timeout_seconds="${timeout_seconds#"${timeout_seconds%%[!0]*}"}"
 
 if command -v timeout >/dev/null 2>&1; then
-  timeout_command=timeout
+  timeout_command='timeout'
 elif command -v gtimeout >/dev/null 2>&1; then
-  timeout_command=gtimeout
+  timeout_command='gtimeout'
 else
   die "timeout or gtimeout is required; install GNU coreutils"
 fi
