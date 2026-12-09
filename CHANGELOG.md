@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.67](https://github.com/icoretech/codex-action/compare/v0.9.66...v0.9.67) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** use Codex 0.175.0 for the action image ([fe214eb](https://github.com/icoretech/codex-action/commit/fe214eb98a7c9e7a6dcb2f70c3ba2fd8ebec4cbc))
+* probe the base64 decode flag without consuming standard input ([6018bb2](https://github.com/icoretech/codex-action/commit/6018bb298b2762d394be3bb3625fb1fae6ee0502))
+
 ## [0.9.66](https://github.com/icoretech/codex-action/compare/v0.9.65...v0.9.66) (2026-12-04)
 
 
