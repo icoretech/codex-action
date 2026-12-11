@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.70](https://github.com/icoretech/codex-action/compare/v0.9.69...v0.9.70) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** use Codex 0.177.1 for the action image ([261eaad](https://github.com/icoretech/codex-action/commit/261eaade03f28876f576418db7a432c9f1623d6d))
+
 ## [0.9.69](https://github.com/icoretech/codex-action/compare/v0.9.68...v0.9.69) (2026-12-11)
 
 
