@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.9.74](https://github.com/icoretech/codex-action/compare/v0.9.73...v0.9.74) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** use Codex 0.179.0 as the default container image ([ddc864c](https://github.com/icoretech/codex-action/commit/ddc864c1065106a671639d8150033e2c2a1936f8))
+
 ## [0.9.73](https://github.com/icoretech/codex-action/compare/v0.9.72...v0.9.73) (2026-12-16)
 
 
